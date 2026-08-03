@@ -1,0 +1,23 @@
+%YAML 1.2
+---
+
+launch:
+  - node_container:
+      pkg: rclcpp_components
+      exec: component_container_mt
+      name: apriltag_pose_container
+      namespace: ""
+      output: screen
+
+      composable_node:
+        - pkg: apriltag_pose
+          plugin: apriltag_pose::AprilTagPoseComponent
+          name: apriltag_pose
+          namespace: ""
+
+          param:
+            - from: "$(find-pkg-share apriltag_pose)/config/apriltag_pose.yaml"
+
+          extra_arg:
+            - name: use_intra_process_comms
+              value: true

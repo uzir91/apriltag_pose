@@ -1,0 +1,16 @@
+# Search detection history before goal acceptance. Zero disables history lookup.
+builtin_interfaces/Duration cache_duration
+
+# Wait for new detections after goal acceptance. Zero disables future waiting.
+builtin_interfaces/Duration lookup_timeout
+
+# Requested raw tag IDs. Empty returns the newest non-empty detection array.
+# All requested IDs must appear in one camera frame.
+int32[] ids
+---
+# Raw detections selected from one camera frame.
+apriltag_msgs/AprilTagDetectionArray detection_array
+string message
+---
+builtin_interfaces/Duration elapsed_time
+int32[] detected_ids

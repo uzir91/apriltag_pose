@@ -1,0 +1,17 @@
+# Search detection history before goal acceptance. Zero disables history lookup.
+builtin_interfaces/Duration cache_duration
+
+# Wait for new detections after goal acceptance. Zero disables future waiting.
+builtin_interfaces/Duration lookup_timeout
+
+# Configured standalone-tag or bundle names.
+# Empty returns every configured pose that can be solved from one camera frame.
+# Every explicitly requested name must be solved from one camera frame.
+string[] names
+---
+# Standalone-tag and bundle poses computed from one camera frame.
+apriltag_pose_msgs/AprilTagPoseArray pose_array
+string message
+---
+builtin_interfaces/Duration elapsed_time
+string[] detected_names

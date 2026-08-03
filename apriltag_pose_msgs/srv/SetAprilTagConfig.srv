@@ -1,0 +1,7 @@
+# Serialized YAML containing standalone_tags and tag_bundles.
+string yaml
+---
+bool success
+string message
+uint32 standalone_tag_count
+uint32 bundle_count

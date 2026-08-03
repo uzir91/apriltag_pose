@@ -1,0 +1,13 @@
+%YAML 1.2
+---
+
+launch:
+  - node:
+      pkg: apriltag_pose
+      exec: apriltag_pose_node
+      name: apriltag_pose
+      namespace: ""
+      output: screen
+
+      param:
+        - from: "$(find-pkg-share apriltag_pose)/config/apriltag_pose.yaml"
